@@ -1,0 +1,7 @@
+---
+layout: base.njk
+title: Domande frequenti
+desc: Le risposte per preparare la tua prima visita.
+---
+<section class="banner"><img src="/assets/2-1660.webp" alt="{{gym.photos[1]}}"><small>Ridge Fitness / {{title}}</small><h1>Domande frequenti</h1></section>
+<section class="pad article"><p class="lead">{{desc}}</p>{% for q,a in gym.faq %}<details id="domanda-{{loop.index}}"><summary>{{q}}</summary><p>{{a}}</p></details>{% endfor %}<a class="line" href="/regolamento/">Regolamento completo ↗</a></section>

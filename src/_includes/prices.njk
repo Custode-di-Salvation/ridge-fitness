@@ -1,0 +1,3 @@
+<div class="prices">{% for label,price in gym.prices %}{% if not home or loop.index<=4 %}
+<div><b>{{label}}</b><strong>${{price}}</strong><span>{{['Un giorno','Una settimana','Un mese','Dodici mesi','Al mese, per chi ha diritto alla riduzione','Al mese, per ogni convivente in più'][loop.index0]}}</span></div>
+{% endif %}{% endfor %}</div>

@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Palestra aperta 24 ore su 24
+home: true
+---
+<section class="hero">
+<img id="slide" fetchpriority="high" src="/assets/1-1660.webp" alt="{{gym.photos[0]}}">
+<div class="intro"><small>Old Grid &nbsp; / &nbsp; Salvation Ridge, WV</small>
+<h1>Allenati<br><em>quando vuoi.</em></h1>
+<p>La tua palestra di quartiere, aperta 24 ore su 24,<br> 7 giorni su 7. A partire da 8 dollari.</p>
+<div class="actions"><a class="btn" href="/abbonamenti/">Vedi abbonamenti <span>↗</span></a><a class="line" href="/spazi/">Esplora la palestra</a></div></div>
+<div class="controls" data-labels="{{gym.photos|join('|')}}"><output>01 / 09</output><button aria-label="Foto precedente">←</button><button aria-label="Foto successiva">→</button></div></section>
+<section class="pad"><small>Nessuna quota di iscrizione</small><div class="between"><h2>Le nostre tariffe</h2><a class="line" href="/abbonamenti/">Tutte le formule ↗</a></div>{% include 'prices.njk' %}</section>
+{% for img,label,heading,copy,path in [[4,'La palestra','190 m² per allenarti','Dalle vetrine della zona cardio alla pedana per gli stacchi, quattro aree in un’unica sala.','spazi'],[2,'Accesso 24 ore su 24','Anche dopo il turno','Entra con il telefono o con la tua tessera elettronica anche quando il personale è assente. Per i minori valgono orari specifici.','regolamento'],[7,'Istruttori','Da solo o in coppia','Concorda gli obiettivi e l’orario della lezione direttamente con un istruttore indipendente.','personal-trainer']] %}
+<section class="pair"><img loading="lazy" src="/assets/{{img}}-1660.webp" alt="{{gym.photos[img-1]}}"><div><small>{{label}}</small><h2>{{heading}}</h2><p>{{copy}}</p><a class="line" href="/{{path}}/">Scopri di più ↗</a></div></section>{% endfor %}
+<section class="pad split"><div><small>Vieni a trovarci</small><h2>Old Grid</h2><p>{{gym.address}}<br>Salvation Ridge, West Virginia<br>Al confine con Downtown.</p><a class="line" href="/contatti/">Come raggiungerci ↗</a></div><div>{% include 'hours.njk' %}</div></section>

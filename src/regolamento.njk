@@ -1,0 +1,7 @@
+---
+layout: base.njk
+title: Regolamento
+desc: Prima di allenarti, leggi le condizioni di accesso e le regole per condividere la sala.
+---
+<section class="banner"><img src="/assets/6-1660.webp" alt="{{gym.photos[5]}}"><small>Ridge Fitness / {{title}}</small><h1>Regolamento</h1></section>
+<section class="pad article"><p class="lead">{{desc}}</p>{% for title,body in gym.rules %}<details id="art-{{loop.index}}"><summary>{{loop.index}}. {{title}}</summary><p>{{body}}</p></details>{% endfor %}</section>

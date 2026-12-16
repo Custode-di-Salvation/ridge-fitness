@@ -1,0 +1,11 @@
+<!doctype html><html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} · Ridge Fitness</title><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="{{ desc or 'Palestra indipendente aperta 24 ore su 24 a Old Grid, Salvation Ridge. Scopri gli spazi, le tariffe e gli orari del personale.' }}">
+<meta property="og:image" content="/assets/1-1660.webp"><link rel="icon" href="/assets/icon.svg"><link rel="stylesheet" href="/assets/style.css?v=3"><script defer src="/assets/app.js?v=3"></script></head>
+<body><a class="skip" href="#contenuto">Vai al contenuto</a>
+<div class="top"><a href="/contatti/"><svg viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10Z"/><circle cx="12" cy="10" r="3"/></svg>{{gym.address}} · Old Grid</a><a href="/contatti/#orari">Orari del personale ↗</a></div>
+<header><a href="/" class="brand">RIDGE FITNESS</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button><nav id="nav">{% for path,name in gym.nav %}{% if loop.index<=5 %}<a {% if page.url=='/'+path+'/' %}aria-current="page"{% endif %} href="/{{path}}/">{{name}}</a>{% endif %}{% endfor %}</nav></header>
+<main id="contenuto">{{content|safe}}</main>
+<footer><div><a class="brand" href="/">RIDGE FITNESS</a><p>{{gym.address}} · Old Grid<br>Salvation Ridge, WV</p></div><div>{% for path,name in gym.nav %}<a href="/{{path}}/">{{name}}</a>{% endfor %}</div></footer>
+</body></html>

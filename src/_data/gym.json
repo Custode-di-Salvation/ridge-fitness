@@ -1,0 +1,206 @@
+{
+  "rules": [
+    [
+      "Accesso alla struttura",
+      "L'accesso alle aree sportive è riservato agli utenti in possesso di un abbonamento o di un pass valido. Ogni utente è tenuto a utilizzare la propria credenziale elettronica, che è personale e non trasferibile.\n\nÈ vietato consentire l'ingresso a persone non autorizzate, condividere le credenziali o mantenere aperte le porte per eludere il sistema di controllo degli accessi."
+    ],
+    [
+      "Registrazione",
+      "Prima di utilizzare la struttura, gli utenti devono completare la registrazione, sottoscrivere le condizioni di utilizzo, compilare la documentazione relativa alla salute e prendere visione delle procedure di sicurezza."
+    ],
+    [
+      "Minorenni",
+      "L'accesso alla sala sportiva è consentito a partire dai 14 anni, previa autorizzazione del genitore o tutore legale.\n\nGli utenti di 14 e 15 anni devono essere accompagnati da un genitore o tutore durante gli orari presidiati. Gli utenti di 16 e 17 anni possono allenarsi autonomamente durante gli orari presidiati, mentre durante le restanti fasce orarie devono essere accompagnati da un genitore o tutore autorizzato."
+    ],
+    [
+      "Abbigliamento",
+      "È richiesto un abbigliamento sportivo appropriato e l'utilizzo di calzature pulite e chiuse. Non è consentito allenarsi a torso nudo, a piedi scalzi o indossando indumenti e accessori incompatibili con l'utilizzo sicuro delle attrezzature."
+    ],
+    [
+      "Utilizzo delle attrezzature",
+      "Le attrezzature devono essere utilizzate conformemente alla loro funzione e alle istruzioni del produttore. Gli utenti sono tenuti a utilizzare i dispositivi di sicurezza previsti e a richiedere assistenza qualora non conoscano il funzionamento di un macchinario.\n\nÈ vietato utilizzare attrezzature danneggiate o contrassegnate come temporaneamente fuori servizio."
+    ],
+    [
+      "Pesi liberi",
+      "Bilancieri, manubri e dischi devono essere riposti negli appositi supporti al termine dell'utilizzo. Non è consentito lasciar cadere deliberatamente i pesi al di fuori delle superfici appositamente predisposte.\n\nÈ consentito l'utilizzo moderato di magnesite liquida. La magnesite in polvere non è ammessa."
+    ],
+    [
+      "Igiene",
+      "Gli utenti devono pulire le superfici delle attrezzature dopo l'utilizzo mediante i prodotti messi a disposizione dalla struttura.\n\nGli spogliatoi, i servizi igienici e le aree comuni devono essere lasciati in condizioni decorose."
+    ],
+    [
+      "Condivisione degli spazi",
+      "Non è consentito occupare inutilmente più postazioni contemporaneamente, riservare attrezzature mediante effetti personali o impedire agli altri utenti di utilizzare i macchinari disponibili."
+    ],
+    [
+      "Comportamento",
+      "Gli utenti sono tenuti a mantenere un comportamento rispettoso nei confronti delle altre persone presenti.\n\nMolestie, intimidazioni, discriminazioni, aggressioni e comportamenti deliberatamente pericolosi non sono tollerati."
+    ],
+    [
+      "Fotografie e registrazioni",
+      "È consentito fotografare o registrare il proprio allenamento, purché non venga compromessa la riservatezza degli altri utenti e non siano ostacolati gli spazi comuni.\n\nFotografie e registrazioni sono vietate negli spogliatoi e nei servizi igienici."
+    ],
+    [
+      "Effetti personali",
+      "Gli armadietti sono destinati esclusivamente all'utilizzo temporaneo durante la permanenza nella struttura. Gli utenti devono provvedere autonomamente alla chiusura mediante lucchetto personale.\n\nGli effetti personali non devono essere lasciati negli armadietti oltre il termine della propria visita."
+    ],
+    [
+      "Attività commerciali",
+      "L'esercizio professionale del personal training è riservato ai professionisti autorizzati dalla gestione. Non sono consentite attività di vendita, promozione commerciale o prestazioni professionali non autorizzate."
+    ],
+    [
+      "Alcol, fumo e sostanze",
+      "È vietato fumare, utilizzare sigarette elettroniche o consumare bevande alcoliche all'interno della struttura.\n\nNon è consentito utilizzare le attrezzature in condizioni di alterazione incompatibili con un allenamento sicuro."
+    ],
+    [
+      "Sicurezza ed emergenze",
+      "Gli utenti devono prendere visione della posizione delle uscite di emergenza, del defibrillatore, della cassetta di primo soccorso e dei dispositivi SOS.\n\nIn caso di emergenza sanitaria o pericolo immediato, contattare il 911 e utilizzare i dispositivi di emergenza disponibili secondo necessità.\n\nGuasti, incidenti e situazioni pericolose devono essere comunicati tempestivamente alla gestione."
+    ],
+    [
+      "Videosorveglianza",
+      "Le aree comuni, gli ingressi e le pertinenze esterne sono sottoposti a videosorveglianza per finalità di sicurezza. Gli spogliatoi e i servizi igienici non sono sottoposti a riprese."
+    ],
+    [
+      "Violazioni del regolamento",
+      "La gestione si riserva la possibilità di richiamare gli utenti, sospendere temporaneamente le credenziali o revocare l'autorizzazione all'accesso in caso di violazioni del regolamento, tenendo conto della gravità e della reiterazione delle condotte."
+    ]
+  ],
+  "photos": [
+    "Ingresso della palestra",
+    "La palestra di notte",
+    "Accoglienza",
+    "Sala di allenamento",
+    "Area cardiovascolare",
+    "Macchine isotoniche",
+    "Pesi liberi",
+    "Allenamento funzionale e allungamento",
+    "Spogliatoi"
+  ],
+  "gear": [
+    "3 tapis roulant · 1 ellittica · 1 cyclette verticale · 1 cyclette reclinata · 1 vogatore",
+    "Una macchina per ciascuna funzione: spinte per il petto, spinte per le spalle, trazioni alla carrucola dall’alto, rematore da seduti, pressa orizzontale, estensione e flessione delle gambe, aperture per petto e deltoidi posteriori, abduzione e adduzione, doppia carrucola regolabile.",
+    "1 gabbia per bilanciere · 1 multipotenza · 1 pedana per stacchi · 1 panca piana mobile · 2 panche regolabili · 3 bilancieri olimpionici · 1 bilanciere EZ · 20 coppie di manubri da 5 a 100 lb · 38 dischi olimpionici per 900 lb · rastrelliere e supporti",
+    "6 tappetini · 8 pesi a campana da 10 a 55 lb · 5 palle mediche da 4 a 12 lb · 10 elastici · 4 rulli per massaggio · 2 palloni da ginnastica · 2 rialzi per salti · 1 sistema di allenamento in sospensione · 1 pedana per l’equilibrio · 3 corde per saltare"
+  ],
+  "hours": [
+    [
+      "Lunedì",
+      "14:00 – 20:00"
+    ],
+    [
+      "Martedì",
+      "09:00 – 13:00"
+    ],
+    [
+      "Mercoledì",
+      "14:00 – 20:00"
+    ],
+    [
+      "Giovedì",
+      "09:00 – 13:00"
+    ],
+    [
+      "Venerdì",
+      "14:00 – 20:00"
+    ],
+    [
+      "Sabato",
+      "09:00 – 15:00"
+    ],
+    [
+      "Domenica",
+      "Personale assente"
+    ]
+  ],
+  "prices": [
+    [
+      "Giornaliero",
+      8
+    ],
+    [
+      "Settimanale",
+      20
+    ],
+    [
+      "Mensile",
+      35
+    ],
+    [
+      "Annuale",
+      350
+    ],
+    [
+      "Mensile ridotto",
+      30
+    ],
+    [
+      "Familiare",
+      30
+    ]
+  ],
+  "nav": [
+    [
+      "la-palestra",
+      "La palestra"
+    ],
+    [
+      "spazi",
+      "Spazi e attrezzature"
+    ],
+    [
+      "abbonamenti",
+      "Abbonamenti"
+    ],
+    [
+      "personal-trainer",
+      "Istruttori"
+    ],
+    [
+      "contatti",
+      "Come raggiungerci"
+    ],
+    [
+      "lavora-con-noi",
+      "Lavora con noi"
+    ],
+    [
+      "regolamento",
+      "Regolamento"
+    ],
+    [
+      "domande-frequenti",
+      "Domande frequenti"
+    ]
+  ],
+  "faq": [
+    [
+      "Posso allenarmi di notte?",
+      "Sì, se sei maggiorenne e hai una credenziale valida. Usa il telefono o il portachiavi elettronico."
+    ],
+    [
+      "Posso entrare per un solo giorno?",
+      "Sì. L’ingresso giornaliero costa 8 dollari, quello settimanale 20. Ricevi una credenziale digitale a scadenza."
+    ],
+    [
+      "Da quale età posso iscrivermi?",
+      "L'accesso alla sala sportiva è consentito a partire dai 14 anni, previa autorizzazione del genitore o tutore legale.\n\nGli utenti di 14 e 15 anni devono essere accompagnati da un genitore o tutore durante gli orari presidiati. Gli utenti di 16 e 17 anni possono allenarsi autonomamente durante gli orari presidiati, mentre durante le restanti fasce orarie devono essere accompagnati da un genitore o tutore autorizzato."
+    ],
+    [
+      "Come si usano gli armadietti?",
+      "Gli armadietti sono destinati esclusivamente all'utilizzo temporaneo durante la permanenza nella struttura. Gli utenti devono provvedere autonomamente alla chiusura mediante lucchetto personale.\n\nGli effetti personali non devono essere lasciati negli armadietti oltre il termine della propria visita."
+    ],
+    [
+      "Ci sono docce?",
+      "Sì, una doccia individuale in ciascuno dei due spogliatoi."
+    ],
+    [
+      "Qualcuno può mostrarmi le macchine?",
+      "Sì, puoi concordare un’introduzione gratuita su appuntamento. Le lezioni personalizzate si pagano separatamente."
+    ],
+    [
+      "Posso pagare in contanti?",
+      "Sì, al banco durante gli orari del personale. Accettiamo anche carta e addebito bancario."
+    ]
+  ],
+  "address": "118 Mill Street"
+}
